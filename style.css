@@ -1,4 +1,6 @@
-* { box-sizing: border-box; }
+* {
+  box-sizing: border-box;
+}
 
 body {
   margin: 0;
@@ -23,7 +25,9 @@ label {
   font-weight: 600;
 }
 
-input, textarea, button {
+input,
+textarea,
+button {
   width: 100%;
   padding: 12px;
   font: inherit;
@@ -38,8 +42,10 @@ button {
   cursor: pointer;
 }
 
-input:focus-visible, textarea:focus-visible,
-button:focus-visible, a:focus-visible {
+input:focus-visible,
+textarea:focus-visible,
+button:focus-visible,
+a:focus-visible {
   outline: 3px solid #b65700;
   outline-offset: 3px;
 }
@@ -49,7 +55,10 @@ button:focus-visible, a:focus-visible {
 }
 
 @media (max-width: 480px) {
-  body { padding: 12px; }
+  body {
+    padding: 12px;
+  }
+
   main {
     margin: 12px auto;
     padding: 16px;
